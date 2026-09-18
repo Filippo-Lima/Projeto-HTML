@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+     <link rel="shortcut icon" href="https://upload.wikimedia.org/wikipedia/pt/thumb/1/1a/Sport-clube-recife.svg/960px-Sport-clube-recife.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" type="image/x-icon">
+     <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h2 class="titulos" style="text-align: center;">Cadastro de Usuário</h2>
+
+<form action="index.html" method="get"
+      onsubmit="alert('Cadastro realizado com sucesso!')"
+      class="forms">
+
+    <div>
+        <label for="idNome">Nome:</label>
+        <input type="text" name="nome" id="idNome" required>
+    </div>
+
+    <div>
+        <label>Sexo:</label>
+
+        <div class="sexo">
+            <input type="radio" id="idMasculino" name="sexo" value="masculino">
+            <label for="idMasculino">Masculino</label>
+
+            <input type="radio" id="idFeminino" name="sexo" value="feminino">
+            <label for="idFeminino">Feminino</label>
+        </div>
+    </div>
+
+    <div>
+        <label for="idObs">Observações:</label>
+        <textarea name="observacoes" rows="4" id="idObs"></textarea>
+    </div>
+
+    <div>
+        <label for="idEmail">Email:</label>
+        <input type="email" name="email" id="idEmail" required>
+    </div>
+
+    <div>
+        <label for="idSenha">Senha:</label>
+        <input type="password" name="senha" id="idSenha" required>
+    </div>
+
+    <div>
+        <label for="idConfirm">Confirmar senha:</label>
+        <input type="password" name="confirmar_senha" id="idConfirm" required>
+    </div>
+
+    <div class="botForm">
+        <button type="submit">Cadastrar</button>
+        <button type="reset">Limpar</button>
+    </div>
+
+</form>
+
+</html>
